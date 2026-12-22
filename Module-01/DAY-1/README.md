@@ -27,8 +27,8 @@ To write a java program to get name from the user and print it.
  ```
 /*
 Program to implement variables and Operators using Java
-Developed by: Revathi S
-RegisterNumber: 212224230228
+Developed by: MOHAMED RAFEEK
+RegisterNumber: 212224220063
 */
 ```
 
